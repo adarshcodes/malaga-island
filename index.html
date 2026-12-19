@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Malaga Island Descendant Alliance · Phippsburg, Maine</title>
+<meta name="description" content="Explore the history of Malaga Island in Maine through a timeline, descendants’ accounts and teaching resources. Independent design concept.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#fcf6e9">
+<link rel="preload" href="assets/type6.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body id="top">
+<svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M4 4l16 16M4 20 20 4"/></symbol>
+<symbol id="mark" viewBox="0 0 100 76">
+<circle cx="61" cy="25" r="18" fill="#c4502c"/>
+<path d="M1 53q10-6 22-6l10-4 8 1 10-5 13 3 5-2 21 7 9 5zm5 4 78-2-8 3-45 1zm16 6 35-2 31 1-12 3-18-1-17 2zm13 6 36-1-18 3z"/>
+<g id="pine"><path d="m37 1-5 11 3-1-6 9 5-1-9 10 7-2-10 11 10-3-13 10 17-4v8h3v-9l15 4-11-10 9 2-10-10 7 1-8-9 5 1-7-9 3 1z"/></g>
+<use href="#pine" transform="translate(-4 17) scale(.66)"/><use href="#pine" transform="translate(27 21) scale(.52)"/><use href="#pine" transform="translate(53 17) scale(.65)"/><use href="#pine" transform="translate(48 25) scale(.43)"/>
+</symbol>
+</defs></svg>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap mast">
+<a class="brand" href="#top" aria-label="Malaga Island Descendant Alliance home"><svg aria-hidden="true"><use href="#mark"/></svg><span>Malaga Island<small>Descendant Alliance</small></span></a>
+<nav id="menu" aria-label="Main">
+<a href="#about">About us</a><a href="#history">Island history</a><a href="#voices">Descendant voices</a><a href="#resources">Resources</a>
+</nav>
+<div class="tools"><button class="icon" aria-label="Search site" data-open="finder"><svg><use href="#search"/></svg></button>
+<button class="btn rust" data-open="support">Support us <svg class="diag"><use href="#arrow"/></svg></button>
+<button class="menu icon" aria-label="Menu" aria-controls="menu" aria-expanded="false"><i></i><i></i></button></div>
+</div></header>
+<main id="main">
+<section class="hero">
+<img class="coast" src="assets/coast.png" fetchpriority="high" alt="An imagined woodcut of a rocky Maine shore, with pines and gulls silhouetted against an orange sun.">
+<div class="wrap">
+<div class="heroText">
+<div class="label"><span></span>Phippsburg, Maine</div>
+<h1>Malaga Island<br>Descendant<br><em>Alliance</em></h1>
+<p>Preserving the history of Malaga Island and connecting the generations of families who called it home.</p>
+<a class="btn" href="#history">Explore our history <svg class="down"><use href="#arrow"/></svg></a>
+</div>
+<button class="sound" aria-pressed="false" aria-label="Ocean sound"><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span id="audioText">Sound off</span></button>
+</div></section>
+<section id="about" class="wrap intro spaced">
+<div class="picture"><img src="assets/harbor.png" alt="Illustration of a wooden fishing boat and coastal homes" loading="lazy"><div class="seal" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="ring" d="M60 60m-45 0a45 45 0 1 1 90 0a45 45 0 1 1-90 0"/></defs><text><textPath href="#ring" textLength="281">MALAGA ISLAND • CASCO BAY • MAINE • </textPath></text><path d="m60 22 6 32 25 6-25 6-6 32-6-32-25-6 25-6z" fill="none" stroke="currentColor"/><path d="M60 22v38l6-6zm31 38H60l6 6zM60 98V60l-6 6zM29 60h31l-6-6z"/></svg></div></div>
+<div><div class="label"><span></span>About the Alliance</div><h2>A community<br>across <em>generations.</em></h2>
+<p>Off the coast of Phippsburg, Maine, a small island was home to a multiracial fishing community. In 1912, the State of Maine forced the families to leave.</p><p>The Malaga Island Descendant Alliance brings families together to preserve their history, share knowledge and decide how their stories are told.</p>
+<a href="#voices" class="link">Meet the voices behind the history <svg><use href="#arrow"/></svg></a></div>
+</section>
+<section id="history" class="history"><div class="wrap spaced">
+<div class="label"><span></span>Island history</div>
+<div class="row"><h2>Through the <em>years.</em></h2><div class="controls"><button class="icon" id="prev" aria-label="Earlier chapter"><svg class="back"><use href="#arrow"/></svg></button><button class="icon" id="next" aria-label="Later chapter"><svg><use href="#arrow"/></svg></button></div></div>
+<div class="dates" role="group" aria-label="Choose a chapter"></div>
+<div id="event" aria-live="polite" aria-atomic="true"></div>
+</div></section>
+<section id="voices" class="wrap spaced"><div class="label"><span></span>Descendant voices</div><h2>In their <em>own words.</em></h2>
+<div id="stories"></div></section>
+<section id="resources"><div class="wrap spaced"><div class="label"><span></span>Resources</div><h2>The reading <em>room.</em></h2>
+<div class="filters" role="group" aria-label="Resource type"></div><div class="list" id="shelf"></div></div></section>
+</main>
+<footer><div class="wrap"><div class="row"><a class="brand" href="#top"><svg aria-hidden="true"><use href="#mark"/></svg><span>Malaga Island<small>Descendant Alliance</small></span></a><button class="link" data-open="support">Support the Alliance <svg class="diag"><use href="#arrow"/></svg></button><a href="#top" class="icon" aria-label="Back to top"><svg class="up"><use href="#arrow"/></svg></a></div>
+<div class="note">Independent design concept by Adarsh Pratap. Illustrations are artistic interpretations, not historical records. <button data-open="credits">Sources &amp; credits</button></div></div></footer>
+<dialog id="finder" aria-labelledby="findtitle"><button class="icon x" aria-label="Close search" data-close><svg><use href="#close"/></svg></button><h2 id="findtitle">Search the site</h2><input autofocus type="search" aria-label="Search by keyword" placeholder="Try “1912”, “families” or “maps”"><div class="list" id="results"></div></dialog>
+<dialog id="support" aria-labelledby="helptitle"><button class="icon x" aria-label="Close" data-close><svg><use href="#close"/></svg></button><div class="label">Demo only</div><h2 id="helptitle">Support the Alliance</h2><p>Preview a gift to support the work of preserving and sharing Malaga Island’s history.</p>
+<form><div class="filters" id="gifts"><button type="button">$25</button><button type="button" aria-pressed="true">$50</button><button type="button">$100</button></div>
+<label for="amount">Gift amount (USD)</label><input id="amount" type="number" required min="1" max="999999" step="0.01" value="50"><button class="btn">Preview gift <svg><use href="#arrow"/></svg></button></form><div id="receipt" hidden></div>
+<small>No funds are collected. Nothing is submitted or saved.</small></dialog>
+<dialog id="credits" aria-labelledby="ctitle"><button class="icon x" aria-label="Close" data-close><svg><use href="#close"/></svg></button><h2 id="ctitle">Sources &amp; credits</h2><p>This independent prototype is unaffiliated with MIDA. All interpretation and public use of family materials would be subject to Alliance approval.</p><p>The timeline draws on the Maine State Museum and Maine Coast Heritage Trust. Published accounts open at their original sources.</p><p>Coastal illustrations created with OpenAI image generation. The ocean sound is synthesized. Typefaces are Newsreader and DM Sans, licensed under the SIL Open Font License.</p><a href="#resources" class="link">Browse sources <svg><use href="#arrow"/></svg></a></dialog>
+</body></html>
